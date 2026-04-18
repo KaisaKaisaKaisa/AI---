@@ -1,0 +1,81 @@
+060: 
+061:   boss_system.connect("boss_status_changed", _on_boss_status_changed)
+062:   chapters.connect("chapter_changed", _on_chapter_changed)
+063:   rooms.connect("room_started", _on_room_started)
+064:   rooms.connect("room_completed", _on_room_completed)
+065:   rooms.connect("room_failed", _on_room_failed)
+066:   contracts.connect("contract_started", _on_contract_started)
+067:   contracts.connect("contract_completed", _on_contract_completed)
+068:   contracts.connect("contract_failed", _on_contract_failed)
+069:   events.connect("event_started", _on_event_started)
+070:   events.connect("event_ended", _on_event_ended)
+071: 
+072:   if player:
+073:     player.projectile_scene = preload("res://scenes/Projectile.tscn")
+074:     player.timeflow = timeflow
+075:     player.connect("card_fired", _on_card_fired)
+076:     player.connect("slash_hit", _on_slash_hit)
+077: 
+078:   _spawn_enemy()
+079:   _update_hud()
+080:   _on_hint_requested("演出开始：J 发射卡牌，U 近战斩击。", 2.4)
+081:   contracts.start_kill_contract(3, 18.0)
+082:   audio_system.play_music("music_stage")
+083: 
+084: func _process(delta: float) -> void:
+085:   if Input.is_action_just_pressed("pause"):
+086:   get_tree().paused = !get_tree().paused
+087:   if get_tree().paused:
+088: \t_on_hint_requested("已暂停，按 P 继续。", 1.2)
+089:   else:
+090: \t_on_hint_requested("继续演出。", 1.2)
+091: 
+092:   if Input.is_action_just_pressed("restart"):
+093:   get_tree().paused = false
+094:   get_tree().reload_current_scene()
+095:   return
+096: 
+097:   if Input.is_action_just_pressed("reload_level"):
+098:   get_tree().paused = false
+099:   get_tree().reload_current_scene()
+100:   return
+101: 
+102:   if player and camera:
+103:   var target: Vector2 = player.global_position
+104:   camera.global_position = camera.global_position.lerp(target, min(1.0, delta * 6.0))
+105:   var progress: float = clampf(target.x / WORLD_WIDTH * 100.0, 0.0, 100.0)
+106:   _update_hud(progress)
+107: 
+108:   if chapters:
+109: \tchapters.update(target.x)
+110:   if rooms:
+111: \trooms.update(delta, target.x, Input.is_action_just_pressed("attack_slash"))
+112:   if contracts:
+113: \tcontracts.update(delta)
+114:   if events:
+115: \tevents.update(delta)
+116: 
+117:   boss_system.update(delta, $World, player)
+118:   boss_system.handle_inputs(Input.is_action_just_pressed("boss_counter"), Input.is_action_just_pressed("boss_execute"))
+119: 
+120:   _apply_event_modifiers()
+121: 
+122: func _apply_event_modifiers() -> void:
+123:   if events.active:
+124:   if events.event_id == "chaos":
+125: \tcombat.score_mul = 1.1
+126: \tcombat.suspicion_mul = 1.2
+127: \tcombat.applause_mul = 0.95
+128:   elif events.event_id == "blessing":
+129: \tcombat.score_mul = 0.95
+130: \tcombat.suspicion_mul = 0.85
+131: \tcombat.applause_mul = 1.15
+132:   else:
+133:   combat.score_mul = 1.0
+134:   combat.suspicion_mul = 1.0
+135:   combat.applause_mul = 1.0
+136: 
+137: func _spawn_enemy() -> void:
+138:   var enemy_scene := preload("res://scenes/Enemy.tscn")
+139:   var enemy := enemy_scene.instantiate()
+140:   enemy.global_position = Vector2(520, 520)

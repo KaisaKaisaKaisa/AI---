@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Git nested repos / temp workspaces
+context7/
+.tmp-skill-repo-8299/
+
+# Runtime / caches
+AppData/
+archive/local-runtime/
+**/.godot/
+**/.tmp_test_runs/
+node_modules/
+
+# Temp files
+.tmp*
+*.pyc
+__pycache__/
+
+# Generated manifests can stay unless too noisy

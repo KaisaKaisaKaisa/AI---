@@ -1,0 +1,10 @@
+Godot Engine v4.6.1.stable.official.14d19694e - https://godotengine.org
+
+user_data_dir=C:/Users/Administrator/AppData/Roaming/Godot/app_userdata/HuanShiXiFa_Migrate
+user://=C:/Users/Administrator/AppData/Roaming/Godot/app_userdata/HuanShiXiFa_Migrate/
+dir_open=true
+dir_open_err=0
+mkdir logs err=0
+file_open=false err=7
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2570)

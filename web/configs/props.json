@@ -1,0 +1,8 @@
+{
+  "defaultRevealSpot": "envelope",
+  "revealProps": [
+    { "id": "envelope", "label": "信封", "x": -5, "z": 10.2 },
+    { "id": "hat", "label": "礼帽", "x": 0, "z": 10.4 },
+    { "id": "flower", "label": "花瓶", "x": 5, "z": 10.2 }
+  ]
+}

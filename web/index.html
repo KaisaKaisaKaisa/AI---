@@ -1,0 +1,78 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>幻时戏法：2D横版</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud-top">
+      <h1>幻时戏法：2D横版</h1>
+      <p>横版闯关 · 飞牌施法 · 终幕Boss</p>
+    </header>
+
+    <section id="introCard" class="intro-card">
+      <h2>游戏背景</h2>
+      <p>你是巡演魔术师，需要在剧场横版关卡中回收失窃手表，并击退破坏演出的Boss观众。</p>
+      <p>本作加入“Zero Second”机制：倒计时归零会进入短暂冻结窗口，你可叠加连发并同步释放，打出高分演出。</p>
+      <p>收集手表可提升掌声，受伤会提升怀疑值。掌声归零或怀疑值满将导致演出失败。</p>
+      <ul>
+        <li>`A/D` 或方向键：左右移动</li>
+        <li>`W` 或 `空格`：跳跃（含二段跳）</li>
+        <li>`J`：发射扑克牌</li>
+        <li>`K`：冥门冲刺（Death's Door风格位移）</li>
+        <li>`U`：近战斩击（可破姿态、补近身输出）</li>
+        <li>`E`：交互（重接线节点/法术祭坛）</li>
+        <li>`Q`：Prime规划窗口（减速后同步爆发）</li>
+        <li>`F`：超频时停（能量满后触发）</li>
+        <li>`1/2`：选择导演卡（风险换收益）</li>
+        <li>系统：章节小Boss、时间裂隙、终幕场景破坏、Boss反制/破招/处决、灵魂门与回溯电荷</li>
+        <li>`P`：暂停/继续，`R`：重开</li>
+        <li>`L`：按当前参数热重载关卡（可在控制台改 `GAME_CONFIG`）</li>
+      </ul>
+      <div class="intro-actions">
+        <button id="startBtn" class="start-btn">开始演出</button>
+      </div>
+    </section>
+
+    <section class="stage-wrap" aria-label="2D横版舞台">
+      <canvas id="game" width="1280" height="720"></canvas>
+    </section>
+
+    <section id="posterOverlay" class="poster-overlay hidden" aria-label="演出背景海报">
+      <article class="poster-board">
+        <h2>《幻时戏法》剧场导览</h2>
+        <p>你将扮演被诅咒剧场中的魔术师信使，在有限时间内完成“偷走-错位-重现”手表演出。</p>
+        <p>演出中将交替进入 Zero 秒冻结窗口与冥门追猎节奏：连击、破招、处决、机关房与章节事件会持续叠加压力。</p>
+        <p>核心目标：维持掌声、压制怀疑值、清除章节首领、破解机关房并完成终幕重现。</p>
+        <ul>
+          <li>移动与机动：`A/D` 移动，`W/空格` 跳跃（二段跳），`K` 冲刺位移</li>
+          <li>攻击与节奏：`J` 飞牌，`U` 斩击，`Q` Prime 窗口，`F` 超频，`G` 冥羽爆发</li>
+          <li>流派切换：`C` 在“奥术飞牌 / 冥门近战”之间切换</li>
+          <li>交互与构筑：`E` 交互，`1/2` 选择导演卡，章节机制与随机事件会实时改变战局</li>
+        </ul>
+        <button id="posterContinueBtn" class="start-btn">继续游戏</button>
+      </article>
+    </section>
+
+    <section class="hud-bottom">
+      <div class="meter">
+        <span>掌声</span>
+        <div class="bar"><i id="applauseBar"></i></div>
+      </div>
+      <div class="meter danger">
+        <span>怀疑值</span>
+        <div class="bar"><i id="suspicionBar"></i></div>
+      </div>
+      <div class="meter progress">
+        <span>进度</span>
+        <div class="bar"><i id="progressBar"></i></div>
+      </div>
+      <div id="sceneHint" class="hint">点击“开始演出”进入2D横版关卡</div>
+    </section>
+  </main>
+  <script src="./game.js"></script>
+</body>
+</html>

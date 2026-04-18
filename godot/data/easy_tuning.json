@@ -1,0 +1,17 @@
+{
+  "timeMul": 2.05,
+  "playerHp": 8,
+  "incomingStressMul": 0.28,
+  "enemySpeedMul": 0.48,
+  "bossRateMul": 0.4,
+  "hazardRateMul": 0.38,
+  "applauseDrainMul": 0.36,
+  "contractFailMul": 0.32,
+  "contractTimerMul": 2.05,
+  "contractTargetMul": 0.44,
+  "roomTargetMul": 0.38,
+  "eliteHpMul": 0.36,
+  "bossHpMul": 0.33,
+  "assistCdMul": 0.62,
+  "assistPowerMul": 1.4
+}

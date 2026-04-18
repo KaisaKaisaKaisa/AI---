@@ -1,0 +1,398 @@
+[
+  {
+    "Mode": "d----",
+    "Name": ".tmp-skill-repo-8299",
+    "Length": null,
+    "LastWriteTime": "2026-03-13T16:43:53.7574312+08:00"
+  },
+  {
+    "Mode": "d----",
+    "Name": "AI游戏作品-幻时戏法",
+    "Length": null,
+    "LastWriteTime": "2026-04-18T16:30:57.299182+08:00"
+  },
+  {
+    "Mode": "d----",
+    "Name": "AppData",
+    "Length": null,
+    "LastWriteTime": "2026-03-16T12:53:14.3391304+08:00"
+  },
+  {
+    "Mode": "d----",
+    "Name": "assets",
+    "Length": null,
+    "LastWriteTime": "2026-03-13T17:36:42.6375664+08:00"
+  },
+  {
+    "Mode": "d----",
+    "Name": "configs",
+    "Length": null,
+    "LastWriteTime": "2026-03-13T16:51:00.1786553+08:00"
+  },
+  {
+    "Mode": "d----",
+    "Name": "context7",
+    "Length": null,
+    "LastWriteTime": "2026-03-15T19:30:07.0351301+08:00"
+  },
+  {
+    "Mode": "d----",
+    "Name": "docs",
+    "Length": null,
+    "LastWriteTime": "2026-03-16T15:59:07.4698372+08:00"
+  },
+  {
+    "Mode": "l----",
+    "Name": "HSXF_Migrate",
+    "Length": null,
+    "LastWriteTime": "2026-03-16T13:04:38.5404654+08:00"
+  },
+  {
+    "Mode": "d----",
+    "Name": "tests",
+    "Length": null,
+    "LastWriteTime": "2026-03-16T18:22:37.1566979+08:00"
+  },
+  {
+    "Mode": "d----",
+    "Name": "tools",
+    "Length": null,
+    "LastWriteTime": "2026-03-16T18:23:14.7024362+08:00"
+  },
+  {
+    "Mode": "d----",
+    "Name": "vendor",
+    "Length": null,
+    "LastWriteTime": "2026-03-13T16:51:00.1835193+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "_main_process_section.txt",
+    "Length": 3186,
+    "LastWriteTime": "2026-03-16T15:00:53.9953124+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "_player_head.txt",
+    "Length": 832,
+    "LastWriteTime": "2026-03-16T13:49:02.0725268+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": ".tmp_config.pyc",
+    "Length": 8757,
+    "LastWriteTime": "2026-03-16T14:22:02.7409768+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": ".tmp_fix_hud_bullets.ps1",
+    "Length": 1961,
+    "LastWriteTime": "2026-03-19T12:38:35.5330516+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": ".tmp_fix_hud_tscn.ps1",
+    "Length": 5396,
+    "LastWriteTime": "2026-03-19T12:32:49.8445282+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": ".tmp_run_godot_gui.ps1",
+    "Length": 710,
+    "LastWriteTime": "2026-03-19T12:22:06.7947411+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": ".tmp_run_non_main_tests.ps1",
+    "Length": 2537,
+    "LastWriteTime": "2026-03-19T11:57:15.6395234+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": ".tmp_server.pyc",
+    "Length": 20862,
+    "LastWriteTime": "2026-03-16T14:18:21.1175849+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": ".tmp_spec_review_prompt.txt",
+    "Length": 1317,
+    "LastWriteTime": "2026-03-15T13:55:15.0583453+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "%ZIP%",
+    "Length": 79805408,
+    "LastWriteTime": "2026-03-15T17:24:21.9377368+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "ART_STYLE_GUIDE.md",
+    "Length": 1540,
+    "LastWriteTime": "2026-03-03T23:20:54.7261187+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "boss-duel.js",
+    "Length": 11794,
+    "LastWriteTime": "2026-03-05T13:27:46.2530786+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "configs-inline.js",
+    "Length": 11008,
+    "LastWriteTime": "2026-03-05T11:08:35.4447485+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "difficulty.js",
+    "Length": 2956,
+    "LastWriteTime": "2026-03-04T08:53:25.4196584+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "GAME_ARCHITECTURE.md",
+    "Length": 4032,
+    "LastWriteTime": "2026-03-04T08:44:29.9849815+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "GAME_DESIGN.md",
+    "Length": 3782,
+    "LastWriteTime": "2026-03-04T07:45:17.786771+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "game.js",
+    "Length": 1577572,
+    "LastWriteTime": "2026-03-14T17:02:07.324904+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_boot.log",
+    "Length": 209,
+    "LastWriteTime": "2026-03-15T21:48:27.7613292+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_gui_run_current.err.log",
+    "Length": 332,
+    "LastWriteTime": "2026-03-19T12:22:08.1568688+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_gui_run_current.out.log",
+    "Length": 29527,
+    "LastWriteTime": "2026-03-19T12:22:11.2512023+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_headless.log",
+    "Length": 574735,
+    "LastWriteTime": "2026-03-15T21:08:20.2849776+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_help.txt",
+    "Length": 15310,
+    "LastWriteTime": "2026-03-16T12:30:22.3465056+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_parallax_smoke.log",
+    "Length": 0,
+    "LastWriteTime": "2026-03-17T14:48:27.3299091+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_parse.log",
+    "Length": 213,
+    "LastWriteTime": "2026-03-15T21:48:15.9345254+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_parse2.log",
+    "Length": 213,
+    "LastWriteTime": "2026-03-15T21:55:09.8207385+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_parse3.log",
+    "Length": 213,
+    "LastWriteTime": "2026-03-15T22:02:55.0747364+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_parse4.log",
+    "Length": 213,
+    "LastWriteTime": "2026-03-15T22:03:12.0192207+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_parse5.log",
+    "Length": 213,
+    "LastWriteTime": "2026-03-15T22:13:30.654975+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_parse6.log",
+    "Length": 213,
+    "LastWriteTime": "2026-03-15T22:20:02.1499446+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_probe.log",
+    "Length": 874,
+    "LastWriteTime": "2026-03-15T21:43:37.9397961+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_run.log",
+    "Length": 29465,
+    "LastWriteTime": "2026-03-16T13:11:38.7256802+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_run2.log",
+    "Length": 459,
+    "LastWriteTime": "2026-03-15T22:17:53.2198686+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_timeflow.log",
+    "Length": 93,
+    "LastWriteTime": "2026-03-15T20:52:35.4992184+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_tmp_probe.log",
+    "Length": 0,
+    "LastWriteTime": "2026-03-17T14:48:27.2914294+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir_env.log",
+    "Length": 443,
+    "LastWriteTime": "2026-03-15T22:29:21.87933+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir.log",
+    "Length": 392,
+    "LastWriteTime": "2026-03-15T22:02:27.0101444+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir10.log",
+    "Length": 444,
+    "LastWriteTime": "2026-03-15T22:27:06.6086475+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir11.log",
+    "Length": 443,
+    "LastWriteTime": "2026-03-15T22:27:52.5242045+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir2.log",
+    "Length": 418,
+    "LastWriteTime": "2026-03-15T22:08:36.2670313+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir3.log",
+    "Length": 390,
+    "LastWriteTime": "2026-03-15T22:09:58.5685634+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir4.log",
+    "Length": 406,
+    "LastWriteTime": "2026-03-15T22:13:14.1967893+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir5.log",
+    "Length": 406,
+    "LastWriteTime": "2026-03-15T22:17:38.2890377+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir7.log",
+    "Length": 422,
+    "LastWriteTime": "2026-03-15T22:23:33.1080683+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir8.log",
+    "Length": 429,
+    "LastWriteTime": "2026-03-15T22:25:06.7976994+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "godot_userdir9.log",
+    "Length": 444,
+    "LastWriteTime": "2026-03-15T22:26:12.3241468+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "index.html",
+    "Length": 3751,
+    "LastWriteTime": "2026-03-05T23:41:22.9929118+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "main_boot_probe.gd",
+    "Length": 476,
+    "LastWriteTime": "2026-03-15T21:42:13.7802638+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "README.md",
+    "Length": 13193,
+    "LastWriteTime": "2026-03-04T20:44:13.0568896+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "run_godot_env.cmd",
+    "Length": 333,
+    "LastWriteTime": "2026-03-15T22:18:24.2921691+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "run_huan_shi_xi_fa.cmd",
+    "Length": 273,
+    "LastWriteTime": "2026-03-16T13:04:51.7794746+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "scoring.js",
+    "Length": 4770,
+    "LastWriteTime": "2026-03-04T08:53:01.7062566+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "style.css",
+    "Length": 3858,
+    "LastWriteTime": "2026-03-05T23:32:04.9163446+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "userdir_probe_cmd.log",
+    "Length": 444,
+    "LastWriteTime": "2026-03-16T12:49:48.1967865+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "userdir_probe.gd",
+    "Length": 630,
+    "LastWriteTime": "2026-03-15T22:27:24.0455014+08:00"
+  },
+  {
+    "Mode": "-a---",
+    "Name": "userdir_probe.log",
+    "Length": 72,
+    "LastWriteTime": "2026-03-16T12:41:57.3886695+08:00"
+  }
+]

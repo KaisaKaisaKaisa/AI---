@@ -1,0 +1,155 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/HUD.gd" id=1]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource(1)
+
+[node name="Root" type="Control" parent="."]
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+size = Vector2(1280, 720)
+
+[node name="HudTop" type="VBoxContainer" parent="Root"]
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 18.0
+offset_top = 14.0
+offset_right = 520.0
+offset_bottom = 90.0
+
+[node name="Title" type="Label" parent="Root/HudTop"]
+text = "幻时戏法：2D横版"
+
+[node name="Subtitle" type="Label" parent="Root/HudTop"]
+text = "横版闯关 · 飞牌施法 · 终幕Boss"
+
+[node name="IntroCard" type="PanelContainer" parent="Root"]
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 18.0
+offset_top = 90.0
+offset_right = 570.0
+offset_bottom = 242.0
+
+[node name="IntroContent" type="VBoxContainer" parent="Root/IntroCard"]
+theme_override_constants/separation = 6
+
+[node name="IntroTitle" type="Label" parent="Root/IntroCard/IntroContent"]
+text = "游戏背景"
+
+[node name="IntroText" type="RichTextLabel" parent="Root/IntroCard/IntroContent"]
+text = "你是巡演魔术师，需要在剧场横版关卡中回收失窃手表，并击退破坏演出的 Boss 观众。\n倒计时归零会进入“Zero Second”冻结窗口，你可同步释放已规划动作，打出高分连段。"
+fit_content = true
+custom_minimum_size = Vector2(0, 56)
+
+[node name="IntroList" type="RichTextLabel" parent="Root/IntroCard/IntroContent"]
+text = "- A/D：移动，W/空格：跳跃，K：冲刺\n- J：飞牌，U：斩击，E：交互\n- Q：Prime 规划，F：超频时停\n- 1/2：选择导演卡，P：暂停，R：重开"
+fit_content = true
+custom_minimum_size = Vector2(0, 92)
+scroll_active = false
+
+[node name="IntroActions" type="HBoxContainer" parent="Root/IntroCard/IntroContent"]
+alignment = 2
+
+[node name="PosterButton" type="Button" parent="Root/IntroCard/IntroContent/IntroActions"]
+text = "查看导览"
+
+[node name="StartButton" type="Button" parent="Root/IntroCard/IntroContent/IntroActions"]
+text = "开始演出"
+
+[node name="PosterOverlay" type="Panel" parent="Root"]
+visible = false
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="PosterBoard" type="PanelContainer" parent="Root/PosterOverlay"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -420
+offset_top = -240
+offset_right = 420
+offset_bottom = 240
+
+[node name="PosterContent" type="VBoxContainer" parent="Root/PosterOverlay/PosterBoard"]
+
+[node name="PosterTitle" type="Label" parent="Root/PosterOverlay/PosterBoard/PosterContent"]
+text = "《幻时戏法》剧场导览"
+
+[node name="PosterText" type="RichTextLabel" parent="Root/PosterOverlay/PosterBoard/PosterContent"]
+text = "你将扮演被诅咒剧场中的魔术师信使，在有限时间内完成“偷走-错位-重现”手表演出。\n演出中将交替进入 Zero 秒冻结窗口与冥门追猎节奏：连击、破招、处决、机关房与章节事件会持续叠加压力。\n核心目标：维持掌声、压制怀疑值、清除章节首领、破解机关房并完成终幕重现。"
+fit_content = true
+
+[node name="PosterList" type="RichTextLabel" parent="Root/PosterOverlay/PosterBoard/PosterContent"]
+text = "- 移动与机动：A/D 移动，W/空格 跳跃（二段跳），K 冲刺位移\n- 攻击与节奏：J 飞牌，U 斩击，Q Prime 窗口，F 超频\n- 流派切换：保留现有主体切换逻辑\n- 交互与构筑：E 交互，1/2 选择导演卡，章节机制与随机事件会实时改变战局"
+fit_content = true
+
+[node name="PosterContinue" type="Button" parent="Root/PosterOverlay/PosterBoard/PosterContent"]
+text = "继续游戏"
+
+[node name="HudBottom" type="HBoxContainer" parent="Root"]
+anchor_left = 0.0
+anchor_top = 1.0
+anchor_right = 0.0
+anchor_bottom = 1.0
+offset_left = 18
+offset_top = -88
+offset_right = 900
+offset_bottom = -10
+
+[node name="ApplauseBox" type="VBoxContainer" parent="Root/HudBottom"]
+
+[node name="ApplauseLabel" type="Label" parent="Root/HudBottom/ApplauseBox"]
+text = "掌声"
+
+[node name="ApplauseBar" type="TextureProgressBar" parent="Root/HudBottom/ApplauseBox"]
+min_value = 0
+max_value = 100
+value = 82
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(220, 10)
+
+[node name="SuspicionBox" type="VBoxContainer" parent="Root/HudBottom"]
+
+[node name="SuspicionLabel" type="Label" parent="Root/HudBottom/SuspicionBox"]
+text = "怀疑值"
+
+[node name="SuspicionBar" type="TextureProgressBar" parent="Root/HudBottom/SuspicionBox"]
+min_value = 0
+max_value = 100
+value = 8
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(220, 10)
+
+[node name="ProgressBox" type="VBoxContainer" parent="Root/HudBottom"]
+
+[node name="ProgressLabel" type="Label" parent="Root/HudBottom/ProgressBox"]
+text = "进度"
+
+[node name="ProgressBar" type="TextureProgressBar" parent="Root/HudBottom/ProgressBox"]
+min_value = 0
+max_value = 100
+value = 0
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(220, 10)
+
+[node name="Hint" type="Label" parent="Root"]
+anchor_left = 0.0
+anchor_top = 1.0
+anchor_right = 0.0
+anchor_bottom = 1.0
+offset_left = 18
+offset_top = -120
+offset_right = 720
+offset_bottom = -92
+text = "点击“开始演出”进入 2D 横版关卡"
